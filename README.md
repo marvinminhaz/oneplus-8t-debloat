@@ -1,6 +1,6 @@
 # OnePlus 8T OxygenOS 11 Debloater
 
-This repository contains a simple shell script to debloat the **OnePlus 8T** running **OxygenOS 11**. It targets pre-installed packages and "bloatware" to improve system performance and privacy.
+This repository contains a simple shell script to debloat the **OnePlus 8T** running **OxygenOS 11**. It targets pre-installed packages and "bloatware" to improve system performance and privacy. The apps that can be uninstalled simply aren't included yet. 
 
 ## ⚠️ Disclaimer
 While this script is based on standard ADB commands, use it at your own risk. Always back up your data before performing system modifications.
